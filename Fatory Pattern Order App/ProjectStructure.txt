@@ -1,0 +1,6 @@
+OnlineStoreFactory/
+├── OnlineStoreFactory.csproj
+├── IOrder.cs
+├── Orders.cs
+├── OrderFactory.cs
+└── Program.cs

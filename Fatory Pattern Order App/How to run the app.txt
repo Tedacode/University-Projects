@@ -1,0 +1,27 @@
+1. Order a physical product
+2. Order a digital product
+3. Order a service
+4. View all orders
+5. Exit the application
+
+Choose an option: 1
+Enter order ID: 001
+Enter delivery address: Example Street 123
+Enter product name: Laptop
+Enter product name price: 2500
+
+✔  Physical product order has been placed.
+
+Choose an option: 4
+
+── 1 order(s) ──────────────────────────
+┌─── Physical Product Order ───────────────┐
+│  ID      : 001
+│  Product : Laptop
+│  Price   : $2,500.00
+│  Address : Example Street 123
+└──────────────────────────────────────────┘
+
+Choose an option: 5
+
+Thank you for using our application!
