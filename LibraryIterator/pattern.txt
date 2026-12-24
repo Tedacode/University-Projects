@@ -1,0 +1,10 @@
+Program.cs (Client)
+     │
+     │  library.CreateIterator()          ← asks collection for a walker
+     ▼
+BookCollection  ──────────────────────────► BookIterator
+  (IIterable)       hands over the list      (IIterator)
+                                               │
+                                               │  HasNext() / Next() / Reset()
+                                               ▼
+                                           Book, Book, Book ...

@@ -1,0 +1,9 @@
+SetTemperature(36.0)
+       │
+       ▼
+TemperatureSensor
+  (ISubject)
+       │  NotifyObservers()
+       ├──────────────────► PhoneAlert.Update(36.0)   → ⚠️ Alert
+       ├──────────────────► Dashboard.Update(36.0)    → Display
+       └──────────────────► DataLogger.Update(36.0)   → Log
