@@ -1,0 +1,9 @@
+Program.cs (Client)
+     │
+     │  new PaymentContext(strategy)
+     ▼
+PaymentContext
+  _strategy = ──────────────────► CreditCardPayment.Pay()
+                                   PayPalPayment.Pay()
+              SetStrategy() ──────► CryptoPayment.Pay()
+              (runtime swap)
